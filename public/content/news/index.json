@@ -1,6 +1,9 @@
 {
   "items": [
     {
+      "base": "test"
+    },
+    {
       "base": "dtcc-partners-digital-tools-that-support-creative-practice-at-liljewall",
       "image": "content/news/dtcc-partners-digital-tools-that-support-creative-practice-at-liljewall-headline.webp"
     },
@@ -30,9 +33,6 @@
     },
     {
       "base": "extension-2025"
-    },
-    {
-      "base": "test"
     }
   ]
 }
