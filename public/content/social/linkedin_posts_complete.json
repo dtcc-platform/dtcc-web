@@ -1,9 +1,52 @@
 {
   "organization_id": "100491988",
-  "total_posts": 39,
-  "posts_with_media": 39,
-  "posts_with_images": 39,
+  "total_posts": 40,
+  "posts_with_media": 40,
+  "posts_with_images": 40,
   "posts": [
+    {
+      "post_id": "urn:li:share:7535638907221254146",
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:share:7535638907221254146/",
+      "published_at": 1796636321458,
+      "commentary": "For architecture firm @[Liljewall](urn:li:organization:3768270), its partnership with the @[Digital Twin Cities Centre](urn:li:organization:100491988), DTCC, provides an important bridge between research and practice. By translating research into tools that support the design process, Liljewall is strengthening its digital capabilities. One tangible outcome is an in-house simulation tool that helps architects assess cloudburst and stormwater risks at an early stage of a project.\n\n“We wanted to create something that could be integrated into the early design process. If we move a building and see that a large volume of water is likely to accumulate in that location, we immediately know that the design needs to be reconsidered. We may need to raise the ground level, reposition the building or identify another way of managing the water,” says @[Ellen Simonsson](urn:li:person:CC1m3Jt593), architect at Liljewall.\n\n“The tool is fast enough to use as part of the sketching process, while still providing results that are sufficiently reliable for that stage of a project. It can be introduced into an ongoing design process, and because it is visual and easy to use, it has also become a service that we can offer our clients,” says @[Cecilia Windh](urn:li:person:JF77kk2eb7), digitalisation strategist and urban planner at Liljewall.\n\nRead the full story on our website.\n\nhttps://lnkd.in/dDJCFJrd",
+      "lifecycle_state": "PUBLISHED",
+      "visibility": "PUBLIC",
+      "media": {
+        "has_media": true,
+        "media_type": "article_thumbnail",
+        "media_urn": null,
+        "image_url": "content/social/linkedin-images/753563890722-b7c16abb.jpg",
+        "thumbnail_urn": "urn:li:image:D4D22AQFUnT0ZxLUw1A",
+        "source": "self",
+        "local_image_path": "content/social/linkedin-images/753563890722-b7c16abb.jpg",
+        "original_image_url": "https://media.licdn.com/dms/image/v2/D4D22AQFUnT0ZxLUw1A/feedshare-image-high-res/B4DaJP2xgzJIAU-/0/1796636088658?e=1798070400&v=beta&t=4gvGv68YwcWLDOEDLaoe-yeUgrTv9YTuSdawaAPOlis"
+      },
+      "original_data": {
+        "isReshareDisabledByAuthor": false,
+        "createdAt": 1796636321458,
+        "lifecycleState": "PUBLISHED",
+        "lastModifiedAt": 1796636323545,
+        "visibility": "PUBLIC",
+        "publishedAt": 1796636321458,
+        "author": "urn:li:organization:100491988",
+        "id": "urn:li:share:7535638907221254146",
+        "distribution": {
+          "feedDistribution": "MAIN_FEED",
+          "thirdPartyDistributionChannels": []
+        },
+        "content": {
+          "article": {
+            "title": "DTCC — News",
+            "thumbnail": "urn:li:image:D4D22AQFUnT0ZxLUw1A",
+            "source": "https://www.dtcc.chalmers.se/news/detail.html?slug=dtcc-partners-digital-tools-that-support-creative-practice-at-liljewall"
+          }
+        },
+        "commentary": "For architecture firm @[Liljewall](urn:li:organization:3768270), its partnership with the @[Digital Twin Cities Centre](urn:li:organization:100491988), DTCC, provides an important bridge between research and practice. By translating research into tools that support the design process, Liljewall is strengthening its digital capabilities. One tangible outcome is an in-house simulation tool that helps architects assess cloudburst and stormwater risks at an early stage of a project.\n\n“We wanted to create something that could be integrated into the early design process. If we move a building and see that a large volume of water is likely to accumulate in that location, we immediately know that the design needs to be reconsidered. We may need to raise the ground level, reposition the building or identify another way of managing the water,” says @[Ellen Simonsson](urn:li:person:CC1m3Jt593), architect at Liljewall.\n\n“The tool is fast enough to use as part of the sketching process, while still providing results that are sufficiently reliable for that stage of a project. It can be introduced into an ongoing design process, and because it is visual and easy to use, it has also become a service that we can offer our clients,” says @[Cecilia Windh](urn:li:person:JF77kk2eb7), digitalisation strategist and urban planner at Liljewall.\n\nRead the full story on our website.\n\nhttps://lnkd.in/dDJCFJrd",
+        "lifecycleStateInfo": {
+          "isEditedByAuthor": false
+        }
+      }
+    },
     {
       "post_id": "urn:li:share:7520841714941739009",
       "post_url": "https://www.linkedin.com/feed/update/urn:li:share:7520841714941739009/",
@@ -15,11 +58,11 @@
         "has_media": true,
         "media_type": "article_thumbnail",
         "media_urn": null,
-        "image_url": "content/social/linkedin-images/752084171494-6137184e.jpg",
+        "image_url": "content/social/linkedin-images/752084171494-eef5a619.jpg",
         "thumbnail_urn": "urn:li:image:D4D22AQFsVvms7jxhww",
         "source": "self",
-        "local_image_path": "content/social/linkedin-images/752084171494-6137184e.jpg",
-        "original_image_url": "https://media.licdn.com/dms/image/v2/D4D22AQFsVvms7jxhww/feedshare-image-high-res/B4DaF9lNsmKsAU-/0/1793108270228?e=1795046400&v=beta&t=H-HiYW5kaO7txfDinRklPxvtgMdYiMSvvDgWj8yYkoU"
+        "local_image_path": "content/social/linkedin-images/752084171494-eef5a619.jpg",
+        "original_image_url": "https://media.licdn.com/dms/image/v2/D4D22AQFsVvms7jxhww/feedshare-image-high-res/B4DaF9lNsmKsAU-/0/1793108270228?e=1798070400&v=beta&t=k8IyMq7Tv4O6Dj7b5GHB_M57W4FszCxjRUtZlp36TdE"
       },
       "original_data": {
         "isReshareDisabledByAuthor": false,
@@ -58,11 +101,11 @@
         "has_media": true,
         "media_type": "image",
         "media_urn": "urn:li:image:D4D22AQEbMH3oTzdIuQ",
-        "image_url": "content/social/linkedin-images/751894388047-dbed23aa.jpg",
+        "image_url": "content/social/linkedin-images/751894388047-a488008c.jpg",
         "thumbnail_urn": null,
         "source": "self",
-        "local_image_path": "content/social/linkedin-images/751894388047-dbed23aa.jpg",
-        "original_image_url": "https://media.licdn.com/dms/image/v2/D4D22AQEbMH3oTzdIuQ/feedshare-image-high-res/B4DaFinmbTH8AU-/0/1792655915754?e=1795046400&v=beta&t=8LN1mpBMvb6tisfOdZFjAWhsm21ysMuBhaWFgdrFhiM"
+        "local_image_path": "content/social/linkedin-images/751894388047-a488008c.jpg",
+        "original_image_url": "https://media.licdn.com/dms/image/v2/D4D22AQEbMH3oTzdIuQ/feedshare-image-high-res/B4DaFinmbTH8AU-/0/1792655915754?e=1798070400&v=beta&t=Qqh4zkWSLzT6ws5fJoXUNGq5iecR8756rGWk5iQfRvQ"
       },
       "original_data": {
         "isReshareDisabledByAuthor": false,
@@ -99,11 +142,11 @@
         "has_media": true,
         "media_type": "article_thumbnail",
         "media_urn": null,
-        "image_url": "content/social/linkedin-images/751421427321-2b52914e.jpg",
+        "image_url": "content/social/linkedin-images/751421427321-bc6e3abe.jpg",
         "thumbnail_urn": "urn:li:image:D4D22AQGpYahOslGcBw",
         "source": "self",
-        "local_image_path": "content/social/linkedin-images/751421427321-2b52914e.jpg",
-        "original_image_url": "https://media.licdn.com/dms/image/v2/D4D22AQGpYahOslGcBw/feedshare-image-high-res/B4DaEfZu23KsAU-/0/1791528201903?e=1795046400&v=beta&t=De4f53WdA3nZcmPL7EY6AsHa0YW02G_1LNAxldJLQnU"
+        "local_image_path": "content/social/linkedin-images/751421427321-bc6e3abe.jpg",
+        "original_image_url": "https://media.licdn.com/dms/image/v2/D4D22AQGpYahOslGcBw/feedshare-image-high-res/B4DaEfZu23KsAU-/0/1791528201903?e=1798070400&v=beta&t=4hT2UzYl7mRAUbACdvXC_rHX2wveN_ESQqiBHYtE4Ac"
       },
       "original_data": {
         "isReshareDisabledByAuthor": false,
@@ -142,11 +185,11 @@
         "has_media": true,
         "media_type": "article_thumbnail",
         "media_urn": null,
-        "image_url": "content/social/linkedin-images/750304749727-71e24859.jpg",
+        "image_url": "content/social/linkedin-images/750304749727-97491dab.jpg",
         "thumbnail_urn": "urn:li:image:D4D22AQFlv9CKziDwSA",
         "source": "self",
-        "local_image_path": "content/social/linkedin-images/750304749727-71e24859.jpg",
-        "original_image_url": "https://media.licdn.com/dms/image/v2/D4D22AQFlv9CKziDwSA/feedshare-image-high-res/B4DaCAsUF_IYAY-/0/1788865497527?e=1795046400&v=beta&t=MNE_AKePuQDH_OcmTmu3u9btKFFEFjnL-gf6WEpq3WA"
+        "local_image_path": "content/social/linkedin-images/750304749727-97491dab.jpg",
+        "original_image_url": "https://media.licdn.com/dms/image/v2/D4D22AQFlv9CKziDwSA/feedshare-image-high-res/B4DaCAsUF_IYAY-/0/1788865497527?e=1798070400&v=beta&t=AWnmGFMpPrODsDohPo2Ff358w4S4YbG7PrWyn0ax8Oo"
       },
       "original_data": {
         "isReshareDisabledByAuthor": false,
@@ -185,11 +228,11 @@
         "has_media": true,
         "media_type": "article_thumbnail",
         "media_urn": null,
-        "image_url": "content/social/linkedin-images/750164714764-ee5f81b2.jpg",
+        "image_url": "content/social/linkedin-images/750164714764-51847c0e.jpg",
         "thumbnail_urn": "urn:li:image:D4D27AQGs46tbKL5kzw",
         "source": "self",
-        "local_image_path": "content/social/linkedin-images/750164714764-ee5f81b2.jpg",
-        "original_image_url": "https://media.licdn.com/dms/image/sync/v2/D4D27AQGs46tbKL5kzw/articleshare-shrink_1280_800/B4DaBs0H6ZGkAg-/0/1788531999109?e=1793761200&v=beta&t=momxgbHCmtvODw4k3DIWQtw3ZDfLnhT8p50ItbNBZ7o"
+        "local_image_path": "content/social/linkedin-images/750164714764-51847c0e.jpg",
+        "original_image_url": "https://media.licdn.com/dms/image/sync/v2/D4D27AQGs46tbKL5kzw/articleshare-shrink_1280_800/B4DaBs0H6ZGkAg-/0/1788531999109?e=1797325200&v=beta&t=xFQBWh18xu7uOMjvV2hqHsTdZgfmbZxQBS9fT29I1D4"
       },
       "original_data": {
         "isReshareDisabledByAuthor": false,
@@ -229,11 +272,11 @@
         "has_media": true,
         "media_type": "image",
         "media_urn": "urn:li:image:D4D22AQGMaQ0Uc6ta3g",
-        "image_url": "content/social/linkedin-images/750091157736-d82f5b0f.jpg",
+        "image_url": "content/social/linkedin-images/750091157736-69aa9630.jpg",
         "thumbnail_urn": null,
         "source": "self",
-        "local_image_path": "content/social/linkedin-images/750091157736-d82f5b0f.jpg",
-        "original_image_url": "https://media.licdn.com/dms/image/v2/D4D22AQGMaQ0Uc6ta3g/feedshare-image-high-res/B4DaBiXU4TKcAU-/0/1788356678621?e=1795046400&v=beta&t=fWp2HHNUkxBFKpmIim_VD-3Tn91VF2ffjtyrJTMB79s"
+        "local_image_path": "content/social/linkedin-images/750091157736-69aa9630.jpg",
+        "original_image_url": "https://media.licdn.com/dms/image/v2/D4D22AQGMaQ0Uc6ta3g/feedshare-image-high-res/B4DaBiXU4TKcAU-/0/1788356678621?e=1798070400&v=beta&t=5dbaAIz8fjR6dvCi34R65oS6W-xEbciXuRmo0n4lp6A"
       },
       "original_data": {
         "isReshareDisabledByAuthor": false,
@@ -287,11 +330,11 @@
         "has_media": true,
         "media_type": "image",
         "media_urn": "urn:li:image:D4D22AQF3gsF3MH7MRg",
-        "image_url": "content/social/linkedin-images/750047241848-bd8ffb14.jpg",
+        "image_url": "content/social/linkedin-images/750047241848-024b6b09.jpg",
         "thumbnail_urn": null,
         "source": "self",
-        "local_image_path": "content/social/linkedin-images/750047241848-bd8ffb14.jpg",
-        "original_image_url": "https://media.licdn.com/dms/image/v2/D4D22AQF3gsF3MH7MRg/feedshare-image-high-res/B4DaBcH5ySGkAU-/0/1788251975894?e=1795046400&v=beta&t=Lz9-hsNR3eJArqTYVZ3DGXeXSoApgIxHUdrUOKsXGME"
+        "local_image_path": "content/social/linkedin-images/750047241848-024b6b09.jpg",
+        "original_image_url": "https://media.licdn.com/dms/image/v2/D4D22AQF3gsF3MH7MRg/feedshare-image-high-res/B4DaBcH5ySGkAU-/0/1788251975894?e=1798070400&v=beta&t=1B8OigbBAMBz66F8mrsJ5Z8UsZBkpGOcHHn4JbcvxCI"
       },
       "original_data": {
         "isReshareDisabledByAuthor": false,
@@ -328,11 +371,11 @@
         "has_media": true,
         "media_type": "image",
         "media_urn": "urn:li:image:D4D22AQGM6WvfSmDZWw",
-        "image_url": "content/social/linkedin-images/749647067316-4df5517d.jpg",
+        "image_url": "content/social/linkedin-images/749647067316-64e1c49b.jpg",
         "thumbnail_urn": null,
         "source": "reshare_parent",
-        "local_image_path": "content/social/linkedin-images/749647067316-4df5517d.jpg",
-        "original_image_url": "https://media.licdn.com/dms/image/v2/D4D22AQGM6WvfSmDZWw/feedshare-image-high-res/B4DaAfO_jdGYAU-/0/1787230419419?e=1795046400&v=beta&t=2Q1nGshTTSf-7nPJDprdr0ERd0eBpCn4g4mmDlDtcV0"
+        "local_image_path": "content/social/linkedin-images/749647067316-64e1c49b.jpg",
+        "original_image_url": "https://media.licdn.com/dms/image/v2/D4D22AQGM6WvfSmDZWw/feedshare-image-high-res/B4DaAfO_jdGYAU-/0/1787230419419?e=1798070400&v=beta&t=FYab9GtP3oKShkEQ9_-41N8rmiNECldaT53IrS84mdM"
       },
       "original_data": {
         "isReshareDisabledByAuthor": false,
@@ -371,11 +414,11 @@
         "has_media": true,
         "media_type": "image",
         "media_urn": "urn:li:image:D4E22AQFwZkNwvGRw5A",
-        "image_url": "content/social/linkedin-images/747589061658-85891d7e.jpg",
+        "image_url": "content/social/linkedin-images/747589061658-bf7de94a.jpg",
         "thumbnail_urn": null,
         "source": "self",
-        "local_image_path": "content/social/linkedin-images/747589061658-85891d7e.jpg",
-        "original_image_url": "https://media.licdn.com/dms/image/v2/D4E22AQFwZkNwvGRw5A/feedshare-image-high-res/B4EZ7.y50EJ0AU-/0/1782391217753?e=1795046400&v=beta&t=r7FNQ1NE9-iR-skcrs6WmJsi8WLOTKr0Kv--PCc5vyo"
+        "local_image_path": "content/social/linkedin-images/747589061658-bf7de94a.jpg",
+        "original_image_url": "https://media.licdn.com/dms/image/v2/D4E22AQFwZkNwvGRw5A/feedshare-image-high-res/B4EZ7.y50EJ0AU-/0/1782391217753?e=1798070400&v=beta&t=4vM_46tKMpLWwmVOvMdyCnuZ3fi3mY8_kXb0f5gSxao"
       },
       "original_data": {
         "isReshareDisabledByAuthor": false,
@@ -413,11 +456,11 @@
         "has_media": true,
         "media_type": "article_thumbnail",
         "media_urn": null,
-        "image_url": "content/social/linkedin-images/747014871108-08bff101.jpg",
+        "image_url": "content/social/linkedin-images/747014871108-889e9557.jpg",
         "thumbnail_urn": "urn:li:image:D5627AQG-91v2VbEqpA",
         "source": "self",
-        "local_image_path": "content/social/linkedin-images/747014871108-08bff101.jpg",
-        "original_image_url": "https://media.licdn.com/dms/image/sync/v2/D5627AQG-91v2VbEqpA/articleshare-shrink_1280_800/B56Z6tMTgaHIAk-/0/1781022145920?e=1793761200&v=beta&t=fnnzrW9h-2I4_ejKfs-zJ2Ryq8Z5zuJgtSVhB7tveE4"
+        "local_image_path": "content/social/linkedin-images/747014871108-889e9557.jpg",
+        "original_image_url": "https://media.licdn.com/dms/image/sync/v2/D5627AQG-91v2VbEqpA/articleshare-shrink_1280_800/B56Z6tMTgaHIAk-/0/1781022145920?e=1797325200&v=beta&t=hMwRp1Jj2NoxYgl4Ae5G0MoUEwc5lH0ZaDryZWQyxSQ"
       },
       "original_data": {
         "isReshareDisabledByAuthor": false,
@@ -434,7 +477,7 @@
         },
         "content": {
           "article": {
-            "description": "Tune in to our centre day on June 4th, held at Visual Arena in Gothenburg. The day entailed updates from the first year of DTCC2, our current projects and what's coming next. In this video, you can also listen to the following keynote presentations...",
+            "description": "Tune in to our centre day on June 4th, held at Visual Arena in Gothenburg. The theme for the day was \"Urban digital twins in the age of AI\" and entailed updates from the first year of DTCC2, our current projects and what's coming next. In this video,...",
             "thumbnail": "urn:li:image:D5627AQG-91v2VbEqpA",
             "source": "https://www.youtube.com/watch?v=n2MwlcjN52Y",
             "title": "DTCC Centre Day 2026"
@@ -457,11 +500,11 @@
         "has_media": true,
         "media_type": "image",
         "media_urn": "urn:li:image:D4D22AQHfO1CzRpDnww",
-        "image_url": "content/social/linkedin-images/746824785244-42436c2e.jpg",
+        "image_url": "content/social/linkedin-images/746824785244-933c1d67.jpg",
         "thumbnail_urn": null,
         "source": "self",
-        "local_image_path": "content/social/linkedin-images/746824785244-42436c2e.jpg",
-        "original_image_url": "https://media.licdn.com/dms/image/v2/D4D22AQHfO1CzRpDnww/feedshare-image-high-res/B4DZ6SL1W0HgAU-/0/1780569039666?e=1795046400&v=beta&t=zIcxB33Ya8g-U_SJdN3NtOZZzYgDodqZyHvD2vDP7pc"
+        "local_image_path": "content/social/linkedin-images/746824785244-933c1d67.jpg",
+        "original_image_url": "https://media.licdn.com/dms/image/v2/D4D22AQHfO1CzRpDnww/feedshare-image-high-res/B4DZ6SL1W0HgAU-/0/1780569039666?e=1798070400&v=beta&t=aNIkpQ_Lr6o_79kezdSY0Geu1PxOR0MTdfB6fTe7RN0"
       },
       "original_data": {
         "isReshareDisabledByAuthor": false,
@@ -505,11 +548,11 @@
         "has_media": true,
         "media_type": "image",
         "media_urn": "urn:li:image:D4D22AQFa9Uo6DT0YBw",
-        "image_url": "content/social/linkedin-images/746023565594-5d47bdbc.jpg",
+        "image_url": "content/social/linkedin-images/746023565594-7b99796b.jpg",
         "thumbnail_urn": null,
         "source": "self",
-        "local_image_path": "content/social/linkedin-images/746023565594-5d47bdbc.jpg",
-        "original_image_url": "https://media.licdn.com/dms/image/v2/D4D22AQFa9Uo6DT0YBw/feedshare-image-high-res/B4DZ4gUydYJYAU-/0/1778658781338?e=1795046400&v=beta&t=DI-zwBRPPDRJJqzvneZ5YkImUihUxZvxQs4B5tTyDhM"
+        "local_image_path": "content/social/linkedin-images/746023565594-7b99796b.jpg",
+        "original_image_url": "https://media.licdn.com/dms/image/v2/D4D22AQFa9Uo6DT0YBw/feedshare-image-high-res/B4DZ4gUydYJYAU-/0/1778658781338?e=1798070400&v=beta&t=0FC6D02Nsyixo6QaC0Ixcm-VzDp4qbxVmH9M60ieYoU"
       },
       "original_data": {
         "isReshareDisabledByAuthor": false,
@@ -555,11 +598,11 @@
         "has_media": true,
         "media_type": "image",
         "media_urn": "urn:li:image:D4D22AQFMcpteU2humw",
-        "image_url": "content/social/linkedin-images/745989490713-2e9b789c.jpg",
+        "image_url": "content/social/linkedin-images/745989490713-10aba464.jpg",
         "thumbnail_urn": null,
         "source": "reshare_parent",
-        "local_image_path": "content/social/linkedin-images/745989490713-2e9b789c.jpg",
-        "original_image_url": "https://media.licdn.com/dms/image/v2/D4D22AQFMcpteU2humw/feedshare-image-high-res/B4DZ4awTRIGwAU-/0/1778565330415?e=1795046400&v=beta&t=LyfE7VbsQsOSzwtOHaIPxsnNR8_6hJIUSsGIuscGcSE"
+        "local_image_path": "content/social/linkedin-images/745989490713-10aba464.jpg",
+        "original_image_url": "https://media.licdn.com/dms/image/v2/D4D22AQFMcpteU2humw/feedshare-image-high-res/B4DZ4awTRIGwAU-/0/1778565330415?e=1798070400&v=beta&t=Z3yv-bygP8023cQKCJu9RYvWWXIL_Hh_yVmHZSwHHOQ"
       },
       "original_data": {
         "isReshareDisabledByAuthor": false,
@@ -598,11 +641,11 @@
         "has_media": true,
         "media_type": "article_thumbnail",
         "media_urn": null,
-        "image_url": "content/social/linkedin-images/745269194917-a4aa8b6c.jpg",
+        "image_url": "content/social/linkedin-images/745269194917-a06ac38e.jpg",
         "thumbnail_urn": "urn:li:image:D4D22AQGYrFDrKX3gmw",
         "source": "self",
-        "local_image_path": "content/social/linkedin-images/745269194917-a4aa8b6c.jpg",
-        "original_image_url": "https://media.licdn.com/dms/image/v2/D4D22AQGYrFDrKX3gmw/feedshare-image-high-res/B4DZ21GF5xGQAY-/0/1776859766997?e=1795046400&v=beta&t=OJcKh9mGDBzfw1FrScp3m8iOdG0rBoJSCQ-Pd3B_GnA"
+        "local_image_path": "content/social/linkedin-images/745269194917-a06ac38e.jpg",
+        "original_image_url": "https://media.licdn.com/dms/image/v2/D4D22AQGYrFDrKX3gmw/feedshare-image-high-res/B4DZ21GF5xGQAY-/0/1776859766997?e=1798070400&v=beta&t=IYnzPkWTmLU_SwGW1JB6iyh6U8LBr57jR6yGOFxzhHI"
       },
       "original_data": {
         "isReshareDisabledByAuthor": false,
@@ -641,11 +684,11 @@
         "has_media": true,
         "media_type": "article_thumbnail",
         "media_urn": null,
-        "image_url": "content/social/linkedin-images/744537577436-1c4d25fe.jpg",
+        "image_url": "content/social/linkedin-images/744537577436-8184d792.jpg",
         "thumbnail_urn": "urn:li:image:D4D22AQGxgE0tSSNwcQ",
         "source": "self",
-        "local_image_path": "content/social/linkedin-images/744537577436-1c4d25fe.jpg",
-        "original_image_url": "https://media.licdn.com/dms/image/v2/D4D22AQGxgE0tSSNwcQ/feedshare-image-high-res/B4DZ1NJajGKMAU-/0/1775115807175?e=1795046400&v=beta&t=ra-lFcNVT2-FSPVTEaUF-tTPCgQeq4tGfQ7DCrdEvzI"
+        "local_image_path": "content/social/linkedin-images/744537577436-8184d792.jpg",
+        "original_image_url": "https://media.licdn.com/dms/image/v2/D4D22AQGxgE0tSSNwcQ/feedshare-image-high-res/B4DZ1NJajGKMAU-/0/1775115807175?e=1798070400&v=beta&t=_u-8LD1OZNO_a62W4mNGqDHxENYQLF7vVxYORadSVYk"
       },
       "original_data": {
         "isReshareDisabledByAuthor": false,
@@ -684,11 +727,11 @@
         "has_media": true,
         "media_type": "article_thumbnail",
         "media_urn": null,
-        "image_url": "content/social/linkedin-images/744216725840-0e5416ba.jpg",
+        "image_url": "content/social/linkedin-images/744216725840-08d1de48.jpg",
         "thumbnail_urn": "urn:li:image:D5622AQHtygSrDFcb7A",
         "source": "self",
-        "local_image_path": "content/social/linkedin-images/744216725840-0e5416ba.jpg",
-        "original_image_url": "https://media.licdn.com/dms/image/v2/D5622AQHtygSrDFcb7A/feedshare-image-high-res/B56Z0fio1uG8AU-/0/1774350667389?e=1795046400&v=beta&t=L_oGmp7xH5mJiM0pSKWMNanjUcijvT9B_b6ioMvvJqY"
+        "local_image_path": "content/social/linkedin-images/744216725840-08d1de48.jpg",
+        "original_image_url": "https://media.licdn.com/dms/image/v2/D5622AQHtygSrDFcb7A/feedshare-image-high-res/B56Z0fio1uG8AU-/0/1774350667389?e=1798070400&v=beta&t=HJPxwbbPqRDi5M9b5XZGbIgGnHHYXeHcjEFZmJVmFHY"
       },
       "original_data": {
         "isReshareDisabledByAuthor": false,
@@ -727,11 +770,11 @@
         "has_media": true,
         "media_type": "image",
         "media_urn": "urn:li:image:D4D22AQFJH4g0Vnuh8A",
-        "image_url": "content/social/linkedin-images/743779927114-1ce921bb.jpg",
+        "image_url": "content/social/linkedin-images/743779927114-b83e8b47.jpg",
         "thumbnail_urn": null,
         "source": "self",
-        "local_image_path": "content/social/linkedin-images/743779927114-1ce921bb.jpg",
-        "original_image_url": "https://media.licdn.com/dms/image/v2/D4D22AQFJH4g0Vnuh8A/feedshare-image-high-res/B4DZzhfA_AGwAY-/0/1773309532712?e=1795046400&v=beta&t=gmA13N9aVb2RtcunfThADb6FTzgjIIr-YxEeRYt6vJ4"
+        "local_image_path": "content/social/linkedin-images/743779927114-b83e8b47.jpg",
+        "original_image_url": "https://media.licdn.com/dms/image/v2/D4D22AQFJH4g0Vnuh8A/feedshare-image-high-res/B4DZzhfA_AGwAY-/0/1773309532712?e=1798070400&v=beta&t=hgGbeJPvpdmWpM7EGSwPZ35eAHnTAKrwX3fldG14ct4"
       },
       "original_data": {
         "isReshareDisabledByAuthor": false,
@@ -768,11 +811,11 @@
         "has_media": true,
         "media_type": "image",
         "media_urn": "urn:li:image:D4D22AQFjGrO-pajcyg",
-        "image_url": "content/social/linkedin-images/743672350339-f8304e33.jpg",
+        "image_url": "content/social/linkedin-images/743672350339-adf6b261.jpg",
         "thumbnail_urn": null,
         "source": "reshare_parent",
-        "local_image_path": "content/social/linkedin-images/743672350339-f8304e33.jpg",
-        "original_image_url": "https://media.licdn.com/dms/image/v2/D4D22AQFjGrO-pajcyg/feedshare-shrink_1280/B4DZzDTTR9GkAc-/0/1772803143026?e=1795046400&v=beta&t=SwBh-OBmxaDGG-FbzZnvl1R0EN2ROxhH1PASzk4kq9Q"
+        "local_image_path": "content/social/linkedin-images/743672350339-adf6b261.jpg",
+        "original_image_url": "https://media.licdn.com/dms/image/v2/D4D22AQFjGrO-pajcyg/feedshare-shrink_1280/B4DZzDTTR9GkAc-/0/1772803143026?e=1798070400&v=beta&t=QKPJLbP8OZIPnMkW01wdmPveNLjVl4NK4YAuMDsI-Eo"
       },
       "original_data": {
         "isReshareDisabledByAuthor": false,
@@ -811,11 +854,11 @@
         "has_media": true,
         "media_type": "article_thumbnail",
         "media_urn": null,
-        "image_url": "content/social/linkedin-images/743162070200-9da2c7a8.jpg",
+        "image_url": "content/social/linkedin-images/743162070200-f6c999d0.jpg",
         "thumbnail_urn": "urn:li:image:D4D27AQF9HbPttE5xEg",
         "source": "self",
-        "local_image_path": "content/social/linkedin-images/743162070200-9da2c7a8.jpg",
-        "original_image_url": "https://media.licdn.com/dms/image/sync/v2/D4D27AQF9HbPttE5xEg/articleshare-shrink_1280_800/B4DZyJqGJVGQAQ-/0/1771836040282?e=1793761200&v=beta&t=drtzse02CFo1PNwhmdGlmGm0apS6XWa4H0Q8cRWem2g"
+        "local_image_path": "content/social/linkedin-images/743162070200-f6c999d0.jpg",
+        "original_image_url": "https://media.licdn.com/dms/image/sync/v2/D4D27AQF9HbPttE5xEg/articleshare-shrink_1280_800/B4DZyJqGJVGQAQ-/0/1771836040282?e=1797325200&v=beta&t=sMOuSqrHJQ0ppDn1h0MnL4o1I49TvJR9cBkyZApjiXs"
       },
       "original_data": {
         "isReshareDisabledByAuthor": false,
